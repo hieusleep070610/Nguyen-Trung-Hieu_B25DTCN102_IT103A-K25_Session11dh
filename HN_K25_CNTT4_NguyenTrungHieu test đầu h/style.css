@@ -1,0 +1,67 @@
+* {
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+.header {
+    background-color: #C0392B;
+    color: white;
+    font-size: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+    padding:0 100px;
+    margin-bottom: 20px;
+}
+
+.header a {
+    color: white;
+    text-decoration: none;
+    margin:10px;
+}
+
+.content_1 {
+    display:flex;
+    justify-content: space-between;
+    gap:40px;
+    align-items: center;
+    width: 1000px;
+    padding:0 100px;
+    margin-bottom: 20px;
+}
+
+.content_1 img {
+    width: 350px;
+    border-top:10px;
+}
+#menu {
+    text-align: center;
+    color: #C0392B;
+
+}
+.content_2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    padding:0 20px;
+    margin-bottom: 20px;
+}
+.content_2 img {
+    width: 250px;
+    height: 150px;
+}
+.food {
+    background-color: #FFF9F5;
+    border-radius: 10px;
+}
+
+.price {
+    color:#C0392B;
+}
+.foot {
+    background-color: black;
+    height: 100px;
+}
